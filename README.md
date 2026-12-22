@@ -10,7 +10,8 @@
 
 🌱 I also have skills in **Spring Boot, Spring AI, MySQL, JavaScript, HTML, and CSS**, and I speak **advanced/fluent English (IELTS certified)** with extensive experience communicating with international clients.
 
-🌐 Connect with me on [![LinkedIn](https://shields.io)](https://linkedin.com)
+🌐 Connect with me on my professional profile on [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/wiliamcherubim) 
+
 
 ---
 
@@ -24,3 +25,9 @@ DevOps ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge
 Data Science ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)  
 
 Utilities Postman ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) 
+
+
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=wiliamcherubim&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=wiliamcherubim&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=wiliamcherubim&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
