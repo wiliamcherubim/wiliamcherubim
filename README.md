@@ -15,28 +15,12 @@
 ---
 
 ### My Skills
+Languages & Frameworks ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Maven](https://img.shields.io/badge/Apache%20Maven-%23C71A36.svg?style=for-the-badge&logo=apachemaven&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-%2345BA4.svg?style=for-the-badge&logo=playwright&logoColor=white)
 
-#### Languages & Frameworks
-![Java](https://shields.io)
-![Spring](https://shields.io)
-![Python](https://shields.io)
-![JavaScript](https://shields.io)
-![MySQL](https://shields.io)
-![Anaconda](https://shields.io)
-![Maven](https://shields.io)
-![Playwright](https://shields.io)
 
-#### AI & Data Science
-![Google Gemini](https://shields.io)
-![NumPy](https://shields.io)
-![Pandas](https://shields.io)
 
-#### DevOps & Cloud
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![Docker](https://shields.io)
-![AWS](https://shields.io)
-![Google Cloud](https://shields.io)
+DevOps ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
 
-#### Utilities
-![Postman](https://shields.io)
+Data Science ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)  
+
+Utilities Postman ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) 
